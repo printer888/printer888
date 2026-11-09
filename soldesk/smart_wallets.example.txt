@@ -1,0 +1,2 @@
+# One Solana wallet address per line. Copy to smart_wallets.txt and fill with wallets you trust.
+# If smart_wallets.txt is missing, the 15-point smart-wallet weight is redistributed across the others.

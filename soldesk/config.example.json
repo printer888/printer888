@@ -1,0 +1,13 @@
+{
+  "starting_equity_usd": 1000,
+  "max_position_pct": 8,
+  "stop_loss_pct": 6,
+  "trail_activate_pct": 12,
+  "trail_distance_pct": 6,
+  "min_score": 70,
+  "max_open_positions": 5,
+  "fail_closed": true,
+  "scan_interval_sec": 60,
+  "monitor_interval_sec": 15,
+  "data_dir": "data"
+}
