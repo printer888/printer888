@@ -1,0 +1,7 @@
+{
+  "secret": "PASTE_YOUR_WEBHOOK_SECRET_HERE",
+  "symbol": "{{ticker}}",
+  "action": "{{strategy.order.action}}",
+  "usdt": 20,
+  "id": "{{ticker}}-{{timenow}}-{{strategy.order.action}}"
+}
